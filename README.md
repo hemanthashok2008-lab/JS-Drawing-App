@@ -1,4 +1,4 @@
-<img width="683" height="532" alt="image" src="https://github.com/user-attachments/assets/6d2567b8-2085-43e3-8ed6-1b407d083b59" /># Ex07 Smiley Drawing using HTML5 Canvas
+# Ex07 Smiley Drawing using HTML5 Canvas
 ## Date:09-12-2026
 ## AIM:
 To design a web application to draw a smiley face using HTML5 Canvas and JavaScript.
